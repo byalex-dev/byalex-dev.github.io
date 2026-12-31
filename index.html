@@ -5,14 +5,39 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>byalex-dev | Programación</title>
   <style>
-    body { font-family: system-ui, sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; }
+    :root {
+      --fondo: #0d1117;
+      --tarjeta: #161b22;
+      --texto: #e6edf3;
+      --acento: #3fb950;
+    }
+    body {
+      background: var(--fondo);
+      color: var(--texto);
+      font-family: Menlo, Consolas, monospace;
+      max-width: 42rem;
+      margin: 3rem auto;
+      padding: 0 1rem;
+      line-height: 1.7;
+    }
+    h1, h2, a { color: var(--acento); }
+    h1::before { content: "$ "; }
+    h2::before { content: "> "; }
+    ul { list-style: none; padding: 0; }
+    li {
+      background: var(--tarjeta);
+      border-left: 3px solid var(--acento);
+      border-radius: 6px;
+      margin-bottom: 0.75rem;
+      padding: 1rem;
+    }
   </style>
 </head>
 <body>
   <h1>Hola, soy byalex-dev</h1>
   <p>Estoy aprendiendo programación y aquí publico mis proyectos.</p>
   <h2>Sobre mí</h2>
-<p>Me gusta crear cosas con código y estoy aprendiendo Python.</p>
+  <p>Me gusta crear cosas con código y estoy aprendiendo Python.</p>
   <h2>Proyectos</h2>
   <ul>
     <li>Esta web (HTML y CSS)</li>
